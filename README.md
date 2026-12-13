@@ -11,7 +11,7 @@
 Tracing clues in forensic science, building intelligent automation in Python, and engineering solutions that work.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigyasa-sinhal/)
-[![GitHub](https://img.shields.io/badge/GitHub-Jigyasa-Sinhal-181717?logo=github&logoColor=white)](https://github.com/jigyasasinhalforensic)
+[![GitHub](https://img.shields.io/badge/GitHub-JigyasaSinhal-181717?logo=github&logoColor=white)](https://github.com/jigyasasinhalforensic)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:jigyasasinhal.forensic@gmail.com)
 
 </div>
