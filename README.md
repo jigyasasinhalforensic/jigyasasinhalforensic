@@ -11,7 +11,7 @@
 Tracing clues in forensic science, building intelligent automation in Python, and engineering solutions that work.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigyasa-sinhal/)
-[![GitHub](https://img.shields.io/badge/GitHub-IshantDutta-181717?logo=github&logoColor=white)](https://github.com/jigyasasinhalforensic)
+[![GitHub](https://img.shields.io/badge/GitHub-Jigyasa-Sinhal-181717?logo=github&logoColor=white)](https://github.com/jigyasasinhalforensic)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:jigyasasinhal.forensic@gmail.com)
 
 </div>
@@ -30,6 +30,8 @@ Tracing clues in forensic science, building intelligent automation in Python, an
 | Project | What it does | Technologies |
 |---|---|---|
 | [Jarvis AI](https://github.com/jigyasasinhalforensic/JARVIS) |Voice-controlled desktop automation, hybrid online/offline AI chat, smart reminders, and Android phone sync. | Python, Gemini API, Ollama, Edge-TTS, SQLite, PyAutoGUI
+| [Adment AI](https://github.com/jigyasasinhalforensic/Adment-code) |A native desktop productivity application built to organize coursework, deadlines, and daily schedules.| Python 3, PySide6 (Qt for Python), QSS (Qt Style Sheets), QPainter & QImage, QSystemTrayIcon & QTimer, QThread, SQLite (sqlite3), pathlib & shutil, datetime & re, Google GenAI SDK (google-genai / Gemini 2.5 Flash), Windows Speech Recognition (System.Speech), pythonw.exeGit & GitHub
+
 ## Digi-COC
 
 **Founder — Digi-COC**
@@ -44,13 +46,19 @@ Building a digital chain-of-custody platform that secures evidence handling and 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=sqlite&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+
+**Desktop GUI & Styling**  
+![PySide6](https://img.shields.io/badge/PySide6_(Qt)-41CD52?logo=qt&logoColor=white)
+![QSS](https://img.shields.io/badge/QSS_(Qt_Style_Sheets)-2CDE85?logo=qt&logoColor=black)
 
 **AI & Voice**  
-![Google Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?logo=googlegemini&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_API_/_GenAI_SDK-8E75B2?logo=googlegemini&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?logo=openai&logoColor=white)
 ![Whisper](https://img.shields.io/badge/Whisper-10A37F?logo=openai&logoColor=white)
-![Speech & TTS](https://img.shields.io/badge/Speech_&_TTS-2B5B84?logo=python&logoColor=white)
+![Windows Speech](https://img.shields.io/badge/Windows_Speech_Recognition-0078D4?logo=windows&logoColor=white)
+![Speech & TTS](https://img.shields.io/badge/Edge--TTS_&_Speech-2B5B84?logo=python&logoColor=white)
 
 **Backend, Databases & Automation**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
