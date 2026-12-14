@@ -31,7 +31,7 @@ Tracing clues in forensic science, building intelligent automation in Python, an
 |---|---|---|
 | [Jarvis AI](https://github.com/jigyasasinhalforensic/JARVIS) |Voice-controlled desktop automation, hybrid online/offline AI chat, smart reminders, and Android phone sync. | Python, Gemini API, Ollama, Edge-TTS, SQLite, PyAutoGUI
 | [Adment AI](https://github.com/jigyasasinhalforensic/Adment-code) |A native desktop productivity application built to organize coursework, deadlines, and daily schedules.| Python 3, PySide6 (Qt for Python), QSS (Qt Style Sheets), QPainter & QImage, QSystemTrayIcon & QTimer, QThread, SQLite (sqlite3), pathlib & shutil, datetime & re, Google GenAI SDK (google-genai / Gemini 2.5 Flash), Windows Speech Recognition (System.Speech), pythonw.exeGit & GitHub
-| [Jarvis AI](https://github.com/jigyasasinhalforensic/CareAudit) |Privacy-first, bilingual (English & Hindi) hospital bill and insurance claim assistant that flags hidden overcharges, duplicate items, and claim risks from PDFs or photos, generates printable A4 PDF audit reports, and auto-deletes uploaded files immediately after analysis. | Python, FastAPI, Uvicorn, PyWebView, Google Gemini API (Structured Outputs), Pydantic, ReportLab 
+| [CareAudit](https://github.com/jigyasasinhalforensic/CareAudit) |Privacy-first, bilingual (English & Hindi) hospital bill and insurance claim assistant that flags hidden overcharges, duplicate items, and claim risks from PDFs or photos, generates printable A4 PDF audit reports, and auto-deletes uploaded files immediately after analysis. | Python, FastAPI, Uvicorn, PyWebView, Google Gemini API (Structured Outputs), Pydantic, ReportLab 
 
 ## Digi-COC
 
