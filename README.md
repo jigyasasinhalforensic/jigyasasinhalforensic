@@ -31,6 +31,7 @@ Tracing clues in forensic science, building intelligent automation in Python, an
 |---|---|---|
 | [Jarvis AI](https://github.com/jigyasasinhalforensic/JARVIS) |Voice-controlled desktop automation, hybrid online/offline AI chat, smart reminders, and Android phone sync. | Python, Gemini API, Ollama, Edge-TTS, SQLite, PyAutoGUI
 | [Adment AI](https://github.com/jigyasasinhalforensic/Adment-code) |A native desktop productivity application built to organize coursework, deadlines, and daily schedules.| Python 3, PySide6 (Qt for Python), QSS (Qt Style Sheets), QPainter & QImage, QSystemTrayIcon & QTimer, QThread, SQLite (sqlite3), pathlib & shutil, datetime & re, Google GenAI SDK (google-genai / Gemini 2.5 Flash), Windows Speech Recognition (System.Speech), pythonw.exeGit & GitHub
+| [Jarvis AI](https://github.com/jigyasasinhalforensic/CareAudit) |Privacy-first, bilingual (English & Hindi) hospital bill and insurance claim assistant that flags hidden overcharges, duplicate items, and claim risks from PDFs or photos, generates printable A4 PDF audit reports, and auto-deletes uploaded files immediately after analysis. | Python, FastAPI, Uvicorn, PyWebView, Google Gemini API (Structured Outputs), Pydantic, ReportLab 
 
 ## Digi-COC
 
@@ -51,21 +52,25 @@ Building a digital chain-of-custody platform that secures evidence handling and 
 **Desktop GUI & Styling**  
 ![PySide6](https://img.shields.io/badge/PySide6_(Qt)-41CD52?logo=qt&logoColor=white)
 ![QSS](https://img.shields.io/badge/QSS_(Qt_Style_Sheets)-2CDE85?logo=qt&logoColor=black)
+![PyWebView](https://img.shields.io/badge/PyWebView-2C3E50?logo=python&logoColor=white)
 
-**AI & Voice**  
+**AI, Voice & Structured Extraction**  
 ![Google Gemini](https://img.shields.io/badge/Gemini_API_/_GenAI_SDK-8E75B2?logo=googlegemini&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?logo=openai&logoColor=white)
 ![Whisper](https://img.shields.io/badge/Whisper-10A37F?logo=openai&logoColor=white)
 ![Windows Speech](https://img.shields.io/badge/Windows_Speech_Recognition-0078D4?logo=windows&logoColor=white)
 ![Speech & TTS](https://img.shields.io/badge/Edge--TTS_&_Speech-2B5B84?logo=python&logoColor=white)
 
-**Backend, Databases & Automation**  
+**Backend, Databases, PDF & Automation**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-499848?logo=gunicorn&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?logo=postman&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white)
+![ReportLab](https://img.shields.io/badge/ReportLab_(PDF)-B30B00?logo=adobeacrobatreader&logoColor=white)
 ![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-3776AB?logo=python&logoColor=white)
 ![System & Cron](https://img.shields.io/badge/Psutil_&_Cron-4EAA25?logo=gnubash&logoColor=white)
 
@@ -74,7 +79,6 @@ Building a digital chain-of-custody platform that secures evidence handling and 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?logo=canva&logoColor=white)
-
 ## Education
 
 - **Dev Bhoomi Uttarakhand University** — BSc. Hons. Forensic Science, 2025–Present ·
